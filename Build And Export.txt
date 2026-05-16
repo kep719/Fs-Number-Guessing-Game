@@ -1,0 +1,14 @@
+//build the folder. NumberGuessingGame will be the folder
+dotnet new console -lang "F#" -o NumberGuessingGame
+
+//copy paste the contents of the commited F# files from GitHub to the files from the newly created folder
+
+//for console run
+dotnet run
+
+//to export as an exe 
+dotnet publish -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true
+
+//exe will be located in this path bin/Release/net10.0/win-x64/publish/
+
+//Program.fs is the main file
